@@ -3,8 +3,8 @@ import conversion as con
 
 
 def test_pulgadas_cm():
-    assert con.centimetrosApulgadas(5.08) == 2
-    assert con.pulgadasAcentimetros(2) == 5.08
+    assert con.centimetros_a_pulgadas(5.08) == 2
+    assert con.pulgadas_a_centimetros(2) == 5.08
 
 
 def test_pies_metros():
